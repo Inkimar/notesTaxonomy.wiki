@@ -15,6 +15,12 @@ That there should be an API for help.
 
 how django seems to do the REST-api
 
+
+
+https://jsonlint.com/
+
+http://jsonapi.org/format/#fetching-filtering
+sparse fieldsets.
 /api/taxonomy/language ( ida glömde)
 -> all the languages you support? vernacular names
 -> iso_639 (two letter one ?), uri, name
